@@ -8537,4 +8537,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-14 06:21:34
+# updated: 2026-12-15 03:27:46
