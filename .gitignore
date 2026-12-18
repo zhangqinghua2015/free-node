@@ -3,3 +3,6 @@ __pycache__/
 .claude/
 cookies.txt
 .venv/
+audio_extractor.py
+main.py.bak
+run_update.sh

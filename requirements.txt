@@ -18,4 +18,5 @@ requests==2.32.3
 shapely==2.1.2
 six==1.17.0
 urllib3==2.3.0
-yt-dlp==2026.8.19
+yt-dlp[default]
+faster-whisper

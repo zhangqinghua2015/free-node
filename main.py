@@ -312,7 +312,7 @@ def detect_channel(url):
             return name
     return None
 
-def ocr_password_from_video(video_url, temp_dir, cookies_file=None, channel=None):
+def _legacy_ocr_password_from_video(video_url, temp_dir, cookies_file=None, channel=None):
     video_path = Path(temp_dir) / "video.mp4"
 
     if not download_video(video_url, video_path, cookies_file):
@@ -1435,6 +1435,14 @@ def main():
     finally:
         shutil.rmtree(temp_dir, ignore_errors=True)
 
+
+
+def ocr_password_from_video(video_url, temp_dir, cookies_file=None, channel=None):
+    from audio_extractor import fast_audio_password
+    pwd = fast_audio_password(video_url, temp_dir, cookies_file)
+    if pwd:
+        return pwd
+    return _legacy_ocr_password_from_video(video_url, temp_dir, cookies_file=cookies_file, channel=channel)
 
 if __name__ == "__main__":
     # Setup YAML representer at startup
