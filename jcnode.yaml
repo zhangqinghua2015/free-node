@@ -9582,4 +9582,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-18 02:14:15
+# updated: 2026-12-18 03:04:46
