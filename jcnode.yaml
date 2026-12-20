@@ -19340,4 +19340,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-19 16:01:18
+# updated: 2026-12-20 00:01:28
