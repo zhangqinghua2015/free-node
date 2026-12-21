@@ -9030,4 +9030,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-21 08:01:41
+# updated: 2026-12-21 16:01:49
