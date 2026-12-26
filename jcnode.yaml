@@ -6140,4 +6140,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-26 14:01:23
+# updated: 2026-12-26 16:01:25
