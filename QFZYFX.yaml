@@ -6238,4 +6238,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-26 05:26:04
+# updated: 2026-12-26 05:29:01
