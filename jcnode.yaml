@@ -4118,4 +4118,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-26 05:25:34
+# updated: 2026-12-26 05:28:33
