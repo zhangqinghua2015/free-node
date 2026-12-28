@@ -8950,4 +8950,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-28 10:02:25
+# updated: 2026-12-28 12:01:55
