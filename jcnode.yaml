@@ -6172,4 +6172,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-28 00:01:47
+# updated: 2026-12-28 02:01:41
