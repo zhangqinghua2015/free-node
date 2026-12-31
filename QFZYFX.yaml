@@ -4685,4 +4685,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2026-12-31 04:22:05
+# updated: 2026-12-31 06:03:45
