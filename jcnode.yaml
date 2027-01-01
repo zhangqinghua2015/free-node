@@ -12268,4 +12268,4 @@ rules:
 - DOMAIN-SUFFIX,openai.com,🌍 国外媒体
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
-# updated: 2027-01-01 10:04:10
+# updated: 2027-01-01 12:03:48
